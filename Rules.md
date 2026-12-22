@@ -11,18 +11,16 @@
 ## 🇺🇸 English Instructions
 
 ### 🚀 How to Run
-1.  Open your terminal.
-2.  Navigate to the project folder.
-3.  Run the following command (requires Python 3 installed):
-    ```bash
-    python3 main.py
-    ```
-    *(Note: Additional implementation details are available in the technical report.)*
+1. Open your terminal.
+2. Navigate to the source directory (`ProjetPOO-Soussi-Elyabany-Bahri`).
+3. Run the game (requires Python 3):
+   ```bash
+   python3 main.py
+   ```
 
-⚠️ **Difficulty Warning:** This game is designed to be challenging, inspired by modern **Rogue-like** mechanics. Death is part of the experience!
+⚠️ **Difficulty Warning:** This game is designed to be challenging, inspired by classic **Rogue-like** mechanics. Death is part of the experience!
 
-### ⌨️ Controls (AZERTY Layout)
-*The game was designed with a French keyboard layout in mind.*
+### ⌨️ Movement Controls (AZERTY Layout)
 
 | Key | Action |
 | :---: | :--- |
@@ -31,6 +29,7 @@
 | **Q** | Move Left |
 | **D** | Move Right |
 | **A** | Diagonal Up-Left |
+| **E** | Diagonal Up-Right |
 | **W** | Diagonal Down-Left |
 | **V** | Diagonal Down-Right |
 | **SPACE** | Wait / Skip Turn |
@@ -42,49 +41,47 @@
 | **U** | **Use** | Use an item from the inventory (Potion, Food). |
 | **T** | **Trash** | Throw away or destroy an item. |
 | **M** | **Magic** | Cast a spell (requires Mana). |
-| **R** | **Rest** | Sleep to regenerate HP and Mana (replaces Up-Right movement). |
+| **R** | **Rest** | Sleep to regenerate HP and Mana. |
 | **K** | **Kill Self** | Instant Game Over (sets HP to 0). |
 
 ### ℹ️ Interface & System
 
 | Key | Function |
 | :---: | :--- |
-| **I** | **Inventory** | Displays full inventory and current stats. |
-| **H** | **Help** | Displays the list of controls. |
-| **B** | **Name** | The hero states their name. |
-| **O** | **Replay** | Play again after Game Over (Oui/Yes). |
-| **N** | **Quit** | Exit the game (Non/No). |
+| **I** | **Inventory** — Displays full inventory and current stats. |
+| **H** | **Help** — Displays the list of controls. |
+| **B** | **Name** — The hero states their name. |
+| **O** | **Replay** — Play again after Game Over (Oui/Yes). |
+| **N** | **Quit** — Exit the game (Non/No). |
 
 ### 🩸 Core Mechanics
 **The Hunger System:**
-* Every action (movement, attack, wait) decreases your **Food** level by **1**.
-* **Starvation:** If Food reaches **0**, you lose **1 HP per turn**.
-* *Warning Message:* "You're hungry, eat or use magic to save yourself".
+- Every action decreases your **Food** level by **1**.
+- **Starvation:** If Food reaches **0**, you lose **1 HP per turn**.
 
 ### 🎒 Items & Bestiary
-* **Consumables:** Brioche (Food), Potion (Heal).
-* **Currency:** Gold ($).
-* **Weapons:** Sword (S), Hammer (Q), Magic Sword (C), Spoof Sword (ç).
-* **Armor:** Bronze (M), Gold (G).
-* **Enemies:** Ghost, Rapido, Spider, Goblin, Dragon.
-* **NPC:** The Merchant (Peaceful).
+- **Consumables:** Brioche (Food), Potion (Heal).
+- **Currency:** Gold (`$`).
+- **Weapons:** Sword (`S`), Hammer (`Q`), Magic Sword (`C`), Spoof Sword (`ç`).
+- **Armor:** Bronze (`M`), Gold (`G`).
+- **Enemies:** Ghost, Rapido, Spider, Goblin, Dragon.
+- **NPC:** The Merchant (Peaceful).
 
 ---
 
 ## 🇫🇷 Instructions Françaises
 
 ### 🚀 Lancement du Jeu
-1.  Ouvrez votre terminal.
-2.  Placez-vous dans le dossier du projet (`ProjetPoo-Soussi-Elyabany-Bahri`).
-3.  Exécutez la commande suivante (Python 3 requis) :
-    ```bash
-    python3 main.py
-    ```
-    *(Note : Les détails techniques et ajouts sont précisés dans le rapport PDF).*
+1. Ouvrez votre terminal.
+2. Placez-vous dans le dossier source (`ProjetPOO-Soussi-Elyabany-Bahri`).
+3. Lancez le jeu (Python 3 requis) :
+   ```bash
+   python3 main.py
+   ```
 
-⚠️ **Attention :** Le jeu est **difficile**, fidèle à la tradition des **Rogue-likes** récents. Préparez-vous à mourir souvent !
+⚠️ **Attention :** Le jeu est exigeant, fidèle à la tradition des **Rogue-likes**. Préparez-vous à mourir souvent !
 
-### ⌨️ Commandes (Clavier AZERTY)
+### ⌨️ Commandes de déplacement (Clavier AZERTY)
 
 | Touche | Action |
 | :---: | :--- |
@@ -93,40 +90,32 @@
 | **Q** | Gauche |
 | **D** | Droite |
 | **A** | Diagonale Haut-Gauche |
+| **E** | Diagonale Haut-Droite |
 | **W** | Diagonale Bas-Gauche |
 | **V** | Diagonale Bas-Droite |
-| **ESPACE** | Attendre un tour (ne rien faire) |
+| **ESPACE** | Attendre un tour |
 
 ### ⚔️ Actions
 
 | Touche | Action | Description |
 | :---: | :--- | :--- |
-| **U** | **Utiliser** | Utiliser un objet de l'inventaire (Use). |
-| **T** | **Jeter** | Jeter ou détruire un objet (Trash). |
-| **M** | **Magie** | Lancer un sort. |
-| **R** | **Dormir** | Récupérer de la vie et du mana (Rest). |
+| **U** | **Utiliser** | Utiliser un objet de l'inventaire (Potion, Nourriture). |
+| **T** | **Jeter** | Jeter ou détruire un objet. |
+| **M** | **Magie** | Lancer un sort (consomme du Mana). |
+| **R** | **Dormir** | Récupérer de la vie et du mana. |
 | **K** | **Suicide** | Met les PV à 0 instantanément. |
 
 ### ℹ️ Interface & Système
 
 | Touche | Fonction |
 | :---: | :--- |
-| **I** | **Inventaire** | Affiche l'inventaire complet et les statistiques. |
-| **H** | **Aide** | Affiche la liste des touches. |
-| **B** | **Nom** | Le héros dit son nom. |
-| **O** | **Rejouer** | Relancer une partie (Oui). |
-| **N** | **Quitter** | Fermer le jeu (Non). |
+| **I** | **Inventaire** — Affiche l'inventaire complet et les statistiques. |
+| **H** | **Aide** — Affiche la liste des touches. |
+| **B** | **Nom** — Le héros annonce son nom. |
+| **O** | **Rejouer** — Relancer une partie après Game Over. |
+| **N** | **Quitter** — Fermer le jeu. |
 
 ### 🩸 Mécaniques Importantes
 **La Faim (Hunger) :**
-* À chaque action (déplacement ou autre), votre niveau de **Nourriture (food)** baisse de **1**.
-* **Famine :** Si la nourriture tombe à **0**, vous perdez **1 PV par tour**.
-* *Message d'alerte :* "You're hungry, eat or use magic to save yourself".
-
-### 🎒 Objets et Monstres
-* **Consommables :** Brioche (Manger), Potion (Soin).
-* **Monnaie :** Or ($).
-* **Armes :** Sword (S), Hammer (Q), Magic Sword (C), Epee Spoof (ç).
-* **Armures :** Bronze (M), Or (G).
-* **Monstres :** Fantôme, Rapido, Araignée, Gobelin, Dragon.
-* **PNJ :** Marchand (Pacifique).
+- À chaque action, votre niveau de **Nourriture** baisse de **1**.
+- **Famine :** Si la nourriture atteint **0**, vous perdez **1 PV par tour**.
